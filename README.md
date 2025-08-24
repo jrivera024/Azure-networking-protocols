@@ -1,18 +1,30 @@
 # Azure-networking-protocols
 
-Observing ICMP traffic
+*In this lab, I explore network traffic between Azure Virtual Machines using Wireshark, focusing on different protocols such as ICMP, SSH, DHCP, DNS, and RDP. I also experiment with Network Security Groups to control inbound and outbound traffic.*
+ ---
+ 
+## Operating Systems Used
+ - Windows 10 (21H2)
+ - Ubuntu Server 20.04
+
+## Observing ICMP traffic
  - Use Remote desktop to connect to window 10 VM  in azure
  - In Window 10 VM install wireshark
  - open wireshark and start packet capture
  - filter for ICMP traffic only
+
+
  <img width="781" height="634" alt="image" src="https://github.com/user-attachments/assets/da21e73d-a2a5-49d8-bcb5-5ec2cc9f90c1" />
+
  
  - Retreive the private IP address of the Ubuntu VM and attempt to ping it from within WIndows 10 VM
+
+   
     <img width="737" height="576" alt="image" src="https://github.com/user-attachments/assets/2321ac61-b656-407d-ac13-c0919bde726b" />
 
     ---
    
-Configuring a Firewall(Network Security Group)
+## Configuring a Firewall(Network Security Group)
   - Initciate a non-stop ping from Windows 10 VM to Ubuntu VM
 
    <img width="368" height="170" alt="image" src="https://github.com/user-attachments/assets/6da40a1d-98d1-4aff-9c14-fa0270af445d" />
